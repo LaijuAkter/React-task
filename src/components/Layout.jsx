@@ -1,21 +1,21 @@
 import { Link, useLocation } from "react-router-dom";
 import DarkModeToggle from "./DarkModeToggle";
-import { FaTachometerAlt, FaProcedures, FaChartBar } from "react-icons/fa";
+import { FaTachometerAlt, FaBoxOpen, FaChartBar } from "react-icons/fa";
 
 export default function Layout({ children }) {
   const location = useLocation();
 
   const menuItems = [
-    { name: "Dashboard", path: "/", icon: <FaTachometerAlt /> },
-    { name: "Surgical Procedures", path: "/procedures", icon: <FaProcedures /> },
-    { name: "Reports", path: "/reports", icon: <FaChartBar /> },
+    
+    { name: "Products", path: "/products", icon: <FaBoxOpen /> },
+
   ];
 
   return (
     <div className="flex min-h-screen bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-white transition-colors">
       {/* Sidebar */}
       <aside className="w-72 bg-gray-900 dark:bg-gray-800 text-white flex flex-col p-6 gap-6 shadow-lg">
-        <h1 className="text-3xl font-bold mb-6">Surgical App</h1>
+        <h1 className="text-3xl font-bold mb-6">My App</h1>
         <nav className="flex flex-col gap-4">
           {menuItems.map((item) => {
             const isActive = location.pathname === item.path;

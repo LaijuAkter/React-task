@@ -1,21 +1,17 @@
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route, Navigate } from "react-router-dom";
 import Layout from "./components/Layout";
-import Dashboard from "./pages/Dashboard";
-import Procedures from "./pages/Procedures";
-import Reports from "./pages/Reports";
+import Products from "./pages/Products";
 
-function App() {
+export default function App() {
   return (
     <Router>
       <Layout>
         <Routes>
-          <Route path="/" element={<Dashboard />} />
-          <Route path="/procedures" element={<Procedures />} />
-          <Route path="/reports" element={<Reports />} />
+          {/* Redirect root "/" to /products */}
+          <Route path="/" element={<Navigate to="/products" />} />
+          <Route path="/products" element={<Products />} />
         </Routes>
       </Layout>
     </Router>
   );
 }
-
-export default App;
