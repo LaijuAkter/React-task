@@ -45,8 +45,7 @@ export default function Procedures() {
 
   return (
     <div className="flex flex-col gap-6">
-      <h2 className="text-3xl font-bold text-gray-800 dark:text-gray-100">Surgical Procedures</h2>
-
+     
       {/* Search + Add Button */}
       <div className="flex flex-col md:flex-row md:justify-between items-start md:items-center gap-4">
         <input
